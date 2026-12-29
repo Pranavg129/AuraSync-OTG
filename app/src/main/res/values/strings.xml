@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AuraSync OTG</string>
+    <string name="developer_credit">Developed by Pranav Goyal</string>
+    <string name="developer_footer">Crafted by Pranav Goyal</string>
+    <string name="developer_github">https://github.com/Pranavg129</string>
+    <string name="notif_channel_backup">OTG Backup Progress</string>
+    <string name="notif_channel_backup_desc">Live transfer progress, speed, and completion alerts for USB OTG backups.</string>
+    <string name="notif_channel_drive">OTG Drive Detection</string>
+    <string name="notif_channel_drive_desc">Alerts when an external HDD, SSD, or USB drive is connected or ready to eject.</string>
+</resources>

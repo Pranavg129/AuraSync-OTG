@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="aura_bg_top">#F4F7FB</color>
+    <color name="aura_bg_bottom">#E8F0FE</color>
+    <color name="aura_blue">#007AFF</color>
+    <color name="aura_mint">#34C759</color>
+    <color name="aura_slate">#0F172A</color>
+</resources>
